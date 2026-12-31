@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="toggle" android:icon="@drawable/brand"
+        android:shortcutShortLabel="@string/shortcut_toggle"
+        android:shortcutLongLabel="@string/shortcut_toggle_detail">
+        <intent android:action="cn.shengdu.audio.TOGGLE"
+            android:targetPackage="cn.shengdu.audio" android:targetClass="cn.shengdu.audio.QuickStart" />
+    </shortcut>
+</shortcuts>

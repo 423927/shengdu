@@ -1,0 +1,4 @@
+<resources>
+    <string name="keys_name">声渡 · 后台音量键</string>
+    <string name="keys_details">允许在其他应用中用音量加减键控制声渡。只在与电脑连接时请求按键过滤，不读取屏幕内容，不保存或发送按键记录。断开后交还系统。</string>
+</resources>

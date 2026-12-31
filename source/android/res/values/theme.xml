@@ -1,0 +1,18 @@
+<resources>
+    <style name="Base" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#F6F9FE</item>
+        <item name="android:colorAccent">#1765E8</item>
+        <item name="android:statusBarColor">#F6F9FE</item>
+        <item name="android:navigationBarColor">#F6F9FE</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Quick" parent="Base">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

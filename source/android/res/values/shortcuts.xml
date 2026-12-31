@@ -1,0 +1,4 @@
+<resources>
+    <string name="shortcut_toggle">串流开关</string>
+    <string name="shortcut_toggle_detail">开始或停止串流</string>
+</resources>
